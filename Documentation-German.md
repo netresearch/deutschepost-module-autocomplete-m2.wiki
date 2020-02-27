@@ -14,8 +14,8 @@ Die nachfolgenden Voraussetzungen müssen für den reibungslosen Betrieb des Mod
 
 Folgende Magento® 2-Versionen werden vom Modul unterstützt:
 
-- Open Source 2.2.x und neuer
-- Commerce 2.2.x und neuer
+- Open Source 2.2.0 und neuer
+- Commerce 2.2.0 und neuer
 
 ## PHP
 
