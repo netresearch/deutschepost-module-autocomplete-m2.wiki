@@ -14,7 +14,8 @@ The following requirements must be met for a smooth operation of the extension.
 
 The following Magento® 2 versions are supported:
 
-- Community Edition (Open Source) 2.2.x
+- Open Source 2.2.0 or newer
+- Commerce 2.2.0 or newer
 
 ## PHP
 
