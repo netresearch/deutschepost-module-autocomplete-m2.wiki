@@ -4,7 +4,7 @@ Das Modul Datafactory Autocomplete bietet Kunden im Shop-Frontend eine automatis
 
 Diese Dokumentation erklärt die **Installation, Konfiguration und Nutzung** des Moduls.
 
-[[TOC]]
+[[_TOC_]]
 
 # Voraussetzungen
 
