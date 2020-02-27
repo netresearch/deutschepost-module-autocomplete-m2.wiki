@@ -26,8 +26,8 @@ These PHP versions are supported by the extension:
 
 Further information can also be found in these files inside the extension package / repository:
 
-- README.md
-- composer.json
+- `README.md`
+- `composer.json`
 
 If in doubt: the version information in the file *composer.json* supersedes any
 other information.
@@ -62,9 +62,9 @@ Further information: https://www.deutschepost.de/en/d/deutsche-post-direkt/addre
 ## Display in the shop frontend
 
 The display in the shop frontend can vary depending on the browser and operating system. The underlying
-functionality of the module is not affected by this. An example is shown in the chapter `Module usage`_.
+functionality of the module is not affected by this. An example is shown in the chapter [Module usage](#module-usage).
 
-Please also note the hints about `Browser support`_.
+Please also note the hints about [Browser support](#browser-support).
 
 ## Supported countries
 
@@ -104,18 +104,18 @@ The configuration in the Magento® 2 admin panel can be found here:
 In this configuration section, the following settings can be made:
 
 - *Enabled*: Select if the module should be activated.
-- *Username*: Enter the username which you received from Deutsche Post Direkt, see `Login data`_.
+- *Username*: Enter the username which you received from Deutsche Post Direkt, see [Login data](#login-data).
 - *Password*: Enter the password for the above user.
 - *Logging enabled*: If enabled, the communication with *Datafactory Autocomplete* will be
-  logged in ``var/log/postdirekt_autocomplete.log``. Note that the general logging in
+  logged in `var/log/postdirekt_autocomplete.log`. Note that the general logging in
   *Advanced → Developer → Log settings* also needs to be enabled.
 
-The module does not have a sandbox mode. You need `Login data`_ in any case.
+The module does not have a sandbox mode. You need [Login data](#login-data) in any case.
 
 ## Magento® 2 configuration
 
 We recommend setting the shop's default country to Germany so the address completion works for the
-customer without selecting the country first (see also `Supported countries`_).
+customer without selecting the country first (see also [Supported countries](#supported-countries)).
 
 If another country is chosen, the address will not be auto-completed.
 
@@ -136,13 +136,12 @@ As soon as sufficient data has been entered into one of the above fields, sugges
 displayed from which the customer can chosse. The other fields will then be filled in automatically (as far
 as possible).
 
-The country has be set to Germany before entering data into the above fields. Otherwise, no
-auto-completion will happen. See also the notes about `Supported countries`_.
+The country has be set to Germany before entering data into the above fields. Otherwise, no auto-completion will happen. See also the notes about [Supported countries](#supported-countries).
 
 ## Address input in the customer account
 
 When editing billing or shipping addresses in the customer account (shop fronted), the address completion
-is also available. The same conditions apply as for a `Checkout order`_.
+is also available. The same conditions apply as for a [Checkout order](#checkout-order).
 
 ## Address input in the Magento® 2 admin panel
 
@@ -157,8 +156,7 @@ If no address suggestions appear, check the following things:
 
 - Is the module enabled?
 - Is the country set to Germany?
-- Are there problems with the login data? This can be checked in the browser console (401 errors)
-  and in the log.
+- Are there problems with the login data? This can be checked in the browser console (401 errors) and in the log.
 
 ## Uninstalling the module
 
@@ -172,4 +170,4 @@ In case of questions or problems, please have a look at the Support Portal (FAQ)
 http://postdirekt.support.netresearch.de/
 
 If the problem cannot be resolved, you can contact the support team via the Support Portal or by sending
-an email to postdirekt.support@netresearch.de
+an email to <postdirekt.support@netresearch.de>
