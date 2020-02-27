@@ -1,16 +1,19 @@
-The module |modulename| provides automated completion of billing and shipping addresses
+# Deutsche Post Direkt Datafactory Autocomplete for Magento® 2
+
+The module Datafactory Autocomplete provides automated completion of billing and shipping addresses
 in Germany for the customer in the shop frontend.
 
 This document covers the *installation, configuration, and usage* of the module.
 
+[[_TOC_]]
 
 # Requirements
 
 The following requirements must be met for a smooth operation of the extension.
 
-## Magento 2
+## Magento® 2
 
-The following |mage1| versions are supported:
+The following Magento® 2 versions are supported:
 
 - Community Edition (Open Source) 1.9.x
 
@@ -39,21 +42,20 @@ For browsers that don't support this, an alternative solution has been implement
 
 The functionality in the shop frontend has been tested in the following desktop browsers:
 
-* Chrome 69
-* Firefox 62
-* Edge 42
-* IE 11
-* Safari 11
-* Opera 56
-
+- Chrome 69
+- Firefox 62
+- Edge 42
+- IE 11
+- Safari 11
+- Opera 56
 
 
 # Hints for using the module
 
 ## Login data
 
-The module communicates with the service *Datafactory Autocomplete* by |dpdirekt|. To use this
-service, login data are required which you get from |dpdirekt|.
+The module communicates with the service *Datafactory Autocomplete* by Deutsche Post Direkt. To use this
+service, login data are required which you get from Deutsche Post Direkt.
 
 Further information: https://www.deutschepost.de/en/d/deutsche-post-direkt/addressfactory.html
 
@@ -74,11 +76,11 @@ country in the shop frontend.
 ## Data protection / GDPR
 
 For address completion, the customer's personal data (street, ZIP code, city) are transmitted
-to |dpdirekt|. This is necessary for the module to function. According to the GDPR, the merchant
+to Deutsche Post Direkt. This is necessary for the module to function. According to the GDPR, the merchant
 needs the agreement from the customer to process the data, e.g. via the shop's
 terms and conditions.
 
-No additional information or metadata are stored in |mage1|, only the customer address entered in the
+No additional information or metadata are stored in Magento® 2, only the customer address entered in the
 shop frontend.
 
 
@@ -95,14 +97,14 @@ save any additional data.
 
 ## Module configuration
 
-The configuration in the |mage1| admin panel can be found here:
+The configuration in the Magento® 2 admin panel can be found here:
 
 > Configuration → Customer → Customer configuration → Deutsche Post Direkt Autocomplete
 
 In this configuration section, the following settings can be made:
 
 - *Enabled*: Select if the module should be activated.
-- *Username*: Enter the username which you received from |dpdirekt|, see `Login data`_.
+- *Username*: Enter the username which you received from Deutsche Post Direkt, see `Login data`_.
 - *Password*: Enter the password for the above user.
 - *Logging enabled*: If enabled, the communication with *Datafactory Autocomplete* will be
   logged in ``var/log/postdirekt_autocomplete.log``. Note that the general logging in
@@ -110,7 +112,7 @@ In this configuration section, the following settings can be made:
 
 The module does not have a sandbox mode. You need `Login data`_ in any case.
 
-## Magento 2 configuration
+## Magento® 2 configuration
 
 We recommend setting the shop's default country to Germany so the address completion works for the
 customer without selecting the country first (see also `Supported countries`_).
@@ -124,11 +126,11 @@ If another country is chosen, the address will not be auto-completed.
 
 In the checkout, billing and shipping addresses can be completed automatically.
 
-These input fields are auto-completed by the |modulename| module:
+These input fields are auto-completed by the Datafactory Autocomplete module:
 
-* Street 1
-* Postal code (ZIP)
-* City
+- Street 1
+- Postal code (ZIP)
+- City
 
 As soon as sufficient data has been entered into one of the above fields, suggestions will be
 displayed from which the customer can chosse. The other fields will then be filled in automatically (as far
@@ -142,7 +144,7 @@ auto-completion will happen. See also the notes about `Supported countries`_.
 When editing billing or shipping addresses in the customer account (shop fronted), the address completion
 is also available. The same conditions apply as for a `Checkout order`_.
 
-## Address input in the |mage1| admin panel
+## Address input in the Magento® 2 admin panel
 
 Address completion is not available in the admin panel.
 
@@ -153,9 +155,9 @@ Address completion is not available in the admin panel.
 
 If no address suggestions appear, check the following things:
 
-* Is the module enabled?
-* Is the country set to Germany?
-* Are there problems with the login data? This can be checked in the browser console (401 errors)
+- Is the module enabled?
+- Is the country set to Germany?
+- Are there problems with the login data? This can be checked in the browser console (401 errors)
   and in the log.
 
 ## Uninstalling the module
