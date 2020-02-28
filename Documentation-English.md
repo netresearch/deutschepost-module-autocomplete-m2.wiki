@@ -1,4 +1,4 @@
-# Deutsche Post Direkt Datafactory Autocomplete for Magento® 2
+# Deutsche Post Direkt Datafactory Autocomplete for Magento 2
 
 The module Datafactory Autocomplete provides automated completion of billing and shipping addresses in Germany for the customer in the shop frontend.
 
@@ -10,7 +10,7 @@ This document covers the *installation, configuration, and usage* of the module.
 
 The following requirements must be met for a smooth operation of the extension.
 
-### Magento® 2
+### Magento 2
 
 The following Magento® 2 versions are supported:
 
@@ -88,7 +88,7 @@ In this configuration section, the following settings can be made:
 
 The module does not have a sandbox mode. You need [Login data](#login-data) in any case.
 
-### Magento® 2 configuration
+### Magento 2 configuration
 
 We recommend setting the shop's default country to Germany so the address completion works for the customer without selecting the country first (see also [Supported countries](#supported-countries)).
 
@@ -115,7 +115,7 @@ The country has be set to Germany before entering data into the above fields. Ot
 
 When editing billing or shipping addresses in the customer account (shop fronted), the address completion is also available. The same conditions apply as for a [Checkout order](#checkout-order).
 
-### Address input in the Magento® 2 admin panel
+### Address input in the Magento 2 admin panel
 
 Address completion is not available in the admin panel.
 
