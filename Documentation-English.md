@@ -4,6 +4,8 @@ The module Datafactory Autocomplete provides automated completion of billing and
 
 This document covers the *installation, configuration, and usage* of the module.
 
+## Table of Contents
+
 [[_TOC_]]
 
 ## Requirements
