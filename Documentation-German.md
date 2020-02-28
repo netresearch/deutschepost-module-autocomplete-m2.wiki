@@ -1,4 +1,4 @@
-# Deutsche Post Direkt Datafactory Autocomplete for Magento® 2
+# Deutsche Post Direkt Datafactory Autocomplete for Magento 2
 
 Das Modul Datafactory Autocomplete bietet Kunden im Shop-Frontend eine automatische Vervollständigung für Rechnungs- und Lieferadressen in Deutschland.
 
@@ -6,18 +6,18 @@ Diese Dokumentation erklärt die **Installation, Konfiguration und Nutzung** des
 
 [[_TOC_]]
 
-# Voraussetzungen
+## Voraussetzungen
 
 Die nachfolgenden Voraussetzungen müssen für den reibungslosen Betrieb des Moduls erfüllt sein.
 
-## Magento® 2
+### Magento 2
 
 Folgende Magento® 2-Versionen werden vom Modul unterstützt:
 
 - Open Source 2.2.0 und neuer
 - Commerce 2.2.0 und neuer
 
-## PHP
+### PHP
 
 Folgende PHP-Versionen werden vom Modul unterstützt:
 
@@ -32,7 +32,7 @@ Weitere Informationen finden Sie auch in diesen Dateien im Modulpackage:
 
 Im Zweifelsfall sind die Versionsangaben in der Datei *composer.json* maßgeblich.
 
-## Browser-Support
+### Browser-Support
 
 Grundsätzlich werden die aktuellen Versionen gängiger Browser unterstützt. Das Modul kann in älteren Browserversionen ebenfalls funktionieren, jedoch wird dies nicht garantiert.
 
@@ -45,35 +45,35 @@ Die Funktion im Shop-Frontend wurde in folgenden Desktop-Browsern getestet:
 - Safari 11
 - Opera 56
 
-# Hinweise zur Verwendung des Moduls
+## Hinweise zur Verwendung des Moduls
 
-## Zugangsdaten
+### Zugangsdaten
 
 Das Modul kommuniziert mit dem Service *Datafactory Autocomplete* von Deutsche Post Direkt. Zur Nutzung sind entsprechende Zugangsdaten notwendig, welche Sie von Deutsche Post Direkt erhalten.
 
 Weitere Informationen: https://www.deutschepost.de/de/d/deutsche-post-direkt/datafactory.html
 
-## Unterstützte Länder
+### Unterstützte Länder
 
 Die Adress-Vervollständigung funktioniert ausschließlich für deutsche Adressen.
 
 Es wird empfohlen, das Standardland im Shop auf Deutschland einzustellen, damit der Kunde im Shop-Frontend das Land nicht selbst wählen muss.
 
-## Datenschutz / DSGVO
+### Datenschutz / DSGVO
 
 Zur Vervollständigung der Kundenadresse werden persönliche Daten des Kunden (Straße, Postleitzahl, Ort) an Deutsche Post Direkt übertragen. Dies ist für die Funktion des Moduls erforderlich. Gemäß DSGVO (Datenschutz-Grundverordnung der EU) müssen Sie sich hierfür das Einverständnis Ihrer Kunden einholen, z.B. über die AGB des Shops.
 
 Es werden keine zusätzlichen Daten oder Meta-Angaben in Magento® 2 gespeichert, sondern lediglich die im Shop-Frontend eingegebene Kundenadresse.
 
-# Installation und Konfiguration
+## Installation und Konfiguration
 
-## Installation
+### Installation
 
 Installieren Sie das Modul gemäß der Anweisung in der Datei *README.md*, die Sie im Modulpackage finden. Achten Sie darauf, alle Anweisungen exakt zu befolgen und keine Schritte zu überspringen.
 
 Bei der Installation werden keine Datenbank-Tabellen verändert oder Felder hinzugefügt, da das Modul keine zusätzlichen Daten speichert.
 
-## Modulkonfiguration
+### Modulkonfiguration
 
 Die Konfigurations-Einstellungen finden Sie im Magento® 2 Adminpanel unter:
 
@@ -88,15 +88,15 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 
 Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugangsdaten](#zugangsdaten) erforderlich.
 
-## Magento® 2 Konfiguration
+### Magento 2 Konfiguration
 
 Es wird empfohlen, das Standardland des Shops auf Deutschland einzustellen, damit die Vervollständigung von Adressen im Shop-Frontend funktioniert, ohne dass der Kunde zunächst das Land wählen muss (siehe auch [Unterstützte Länder](#unterst%C3%BCtzte-l%C3%A4nder)).
 
 Wenn ein anderes Land eingestellt ist, erfolgt keine Vervollständigung der Adresse.
 
-# Modulnutzung
+## Modulnutzung
 
-## Bestellung im Checkout
+### Bestellung im Checkout
 
 Im Checkout steht die Vervollständigung für Rechnungs- und Lieferadressen zur Verfügung.
 
@@ -110,17 +110,17 @@ Sobald in eines der o.g. Felder Daten eingegeben werden, die zur Vervollständig
 
 Das Land muss auf Deutschland eingestellt sein, bevor in die o.g. Felder Daten eingegeben werden, sonst erfolgt keine Vervollständigung. Beachten Sie die Hinweise im Abschnitt [Unterstützte Länder](#unterst%C3%BCtzte-l%C3%A4nder).
 
-## Adresseingabe im Kundenkonto
+### Adresseingabe im Kundenkonto
 
 Beim Bearbeiten von Rechungs- und Lieferadressen im Kundenkonto steht die Adress-Vervollständigung im Shop-Frontend ebenfalls zur Verfügung. Es gelten die gleichen Bedingungen wie bei einer [Bestellung im Checkout](#bestellung-im-checkout).
 
-## Adresseingabe im Magento® 2 Adminpanel
+### Adresseingabe im Magento 2 Adminpanel
 
 Im Adminpanel steht die Adress-Vervollständigung nicht zur Verfügung.
 
-# Troubleshooting
+## Troubleshooting
 
-## Keine Adressvorschläge
+### Keine Adressvorschläge
 
 Wenn bei der Eingabe von Adressen keine Vorschläge erscheinen, prüfen Sie folgende Punkte:
 
@@ -128,13 +128,13 @@ Wenn bei der Eingabe von Adressen keine Vorschläge erscheinen, prüfen Sie folg
 - Ist das Land auf Deutschland eingestellt?
 - Gibt es Probleme mit den Zugangsdaten? Diese sind an 401-Fehlern in der Browserkonsole (Dev Tools) sowie im Log erkennbar.
 
-# Modul deinstallieren
+## Modul deinstallieren
 
 Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Modul zu deinstallieren. Die Datei *README.md* ist im Package enthalten.
 
-# Modulnutzung
+## Modulnutzung
 
-## Bestellung im Checkout
+### Bestellung im Checkout
 
 Im Checkout steht die Vervollständigung für Rechnungs- und Lieferadressen zur Verfügung.
 
@@ -148,10 +148,10 @@ Sobald in eines der o.g. Felder Daten eingegeben werden, die zur Vervollständig
 
 Das Land muss auf Deutschland eingestellt sein, bevor in die o.g. Felder Daten eingegeben werden, sonst erfolgt keine Vervollständigung. Beachten Sie die Hinweise im Abschnitt [Unterstützte Länder](#unterst%C3%BCtzte-l%C3%A4nder).
 
-## Adresseingabe im Kundenkonto
+### Adresseingabe im Kundenkonto
 
 Beim Bearbeiten von Rechungs- und Lieferadressen im Kundenkonto steht die Adress-Vervollständigung im Shop-Frontend ebenfalls zur Verfügung. Es gelten die gleichen Bedingungen wie bei einer [Bestellung im Checkout](#bestellung-im-checkout).
 
-## Adresseingabe im Magento® 2 Adminpanel
+### Adresseingabe im Magento 2 Adminpanel
 
 Im Adminpanel steht die Adress-Vervollständigung nicht zur Verfügung.
