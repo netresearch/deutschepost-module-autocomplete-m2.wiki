@@ -6,18 +6,18 @@ This document covers the *installation, configuration, and usage* of the module.
 
 [[_TOC_]]
 
-# Requirements
+## Requirements
 
 The following requirements must be met for a smooth operation of the extension.
 
-## Magento® 2
+### Magento® 2
 
 The following Magento® 2 versions are supported:
 
 - Open Source 2.2.0 or newer
 - Commerce 2.2.0 or newer
 
-## PHP
+### PHP
 
 These PHP versions are supported by the extension:s
 
@@ -32,7 +32,7 @@ Further information can also be found in these files inside the extension packag
 
 If in doubt: the version information in the file *composer.json* supersedes any other information.
 
-## Browser support
+### Browser support
 
 The extension supports common browsers in their latest versions. It might also work in older browser versions, however this is not guaranteed.
 
@@ -45,35 +45,35 @@ The functionality in the shop frontend has been tested in the following desktop 
 - Safari 11
 - Opera 56
 
-# Hints for using the module
+## Hints for using the module
 
-## Login data
+### Login data
 
 The module communicates with the service *Datafactory Autocomplete* by Deutsche Post Direkt. To use this service, login data are required which you get from Deutsche Post Direkt.
 
 Further information at https://www.deutschepost.de/en/d/deutsche-post-direkt/addressfactory.html
 
-## Supported countries
+### Supported countries
 
 The address completion is only available for addresses in Germany.
 
 We recommend setting the shop's default country to Germany so the customer doesn't have to select the country in the shop frontend.
 
-## Data protection / GDPR
+### Data protection / GDPR
 
 For address completion, the customer's personal data (street, ZIP code, city) are transmitted to Deutsche Post Direkt. This is necessary for the module to function. According to the GDPR, the merchant needs the agreement from the customer to process the data, e.g. via the shop's terms and conditions.
 
 No additional information or metadata are stored in Magento® 2, only the customer address entered in the shop frontend.
 
-# Installation and configuration
+## Installation and configuration
 
-## Installation
+### Installation
 
 Install the module according to the instructions from the file *README.md* which you can find in the module package. It is very important to follow all steps exactly as shown there. Do not skip any steps.
 
 No database tables or fields are modified during installation, because the module does not save any additional data.
 
-## Module configuration
+### Module configuration
 
 The configuration in the Magento® 2 admin panel can be found here:
 
@@ -88,15 +88,15 @@ In this configuration section, the following settings can be made:
 
 The module does not have a sandbox mode. You need [Login data](#login-data) in any case.
 
-## Magento® 2 configuration
+### Magento® 2 configuration
 
 We recommend setting the shop's default country to Germany so the address completion works for the customer without selecting the country first (see also [Supported countries](#supported-countries)).
 
 If another country is chosen, the address will not be auto-completed.
 
-# Module usage
+## Module usage
 
-## Checkout order
+### Checkout order
 
 In the checkout, billing and shipping addresses can be completed automatically.
 
@@ -111,15 +111,15 @@ as possible).
 
 The country has be set to Germany before entering data into the above fields. Otherwise, no auto-completion will happen. See also the notes about [Supported countries](#supported-countries).
 
-## Address input in the customer account
+### Address input in the customer account
 
 When editing billing or shipping addresses in the customer account (shop fronted), the address completion is also available. The same conditions apply as for a [Checkout order](#checkout-order).
 
-## Address input in the Magento® 2 admin panel
+### Address input in the Magento® 2 admin panel
 
 Address completion is not available in the admin panel.
 
-# Troubleshooting
+## Troubleshooting
 
 ## No address suggestions
 
@@ -129,12 +129,12 @@ If no address suggestions appear, check the following things:
 - Is the address country set to Germany?
 - Are there problems with the login data? This can be checked in the browser console and in the log.
 
-## Uninstalling the module
+### Uninstalling the module
 
 To uninstall the module, follow the steps described in the file *readme.md* from
 the module package.
 
-# Technical support
+## Technical support
 
 In case of questions or problems, please have a look at the Support Portal (FAQ) first:
 http://postdirekt.support.netresearch.de/
