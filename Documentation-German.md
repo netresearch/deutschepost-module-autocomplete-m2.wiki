@@ -1,8 +1,10 @@
-# Deutsche Post Direkt Datafactory Autocomplete for Magento 2
+# Deutsche Post Direkt Datafactory Autocomplete für Magento 2
 
 Das Modul Datafactory Autocomplete bietet Kunden im Shop-Frontend eine automatische Vervollständigung für Rechnungs- und Lieferadressen in Deutschland.
 
 Diese Dokumentation erklärt die **Installation, Konfiguration und Nutzung** des Moduls.
+
+## Inhaltsverzeichnis
 
 [[_TOC_]]
 
