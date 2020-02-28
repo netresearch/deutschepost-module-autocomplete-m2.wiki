@@ -53,12 +53,6 @@ Das Modul kommuniziert mit dem Service *Datafactory Autocomplete* von Deutsche P
 
 Weitere Informationen: https://www.deutschepost.de/de/d/deutsche-post-direkt/datafactory.html
 
-## Darstellung im Shop-Frontend
-
-Die optische Darstellung der Adress-Vervollständigung im Shop-Frontend kann je nach Browser und Betriebssystem variieren. Die grundlegende Funktionalität ist davon jedoch nicht betroffen. Ein Beispiel sehen Sie im Abschnitt [Modulnutzung](#modulnutzung).
-
-Beachten Sie bitte auch die Hinweise zum [Browser-Support](#browser-support).
-
 ## Unterstützte Länder
 
 Die Adress-Vervollständigung funktioniert ausschließlich für deutsche Adressen.
