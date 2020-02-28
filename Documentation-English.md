@@ -53,12 +53,6 @@ The module communicates with the service *Datafactory Autocomplete* by Deutsche 
 
 Further information at https://www.deutschepost.de/en/d/deutsche-post-direkt/addressfactory.html
 
-## Display in the shop frontend
-
-The display in the shop frontend can vary depending on the browser and operating system. The underlying functionality of the module is not affected by this. An example is shown in the chapter [Module usage](#module-usage).
-
-Please also note the hints about [Browser support](#browser-support).
-
 ## Supported countries
 
 The address completion is only available for addresses in Germany.
