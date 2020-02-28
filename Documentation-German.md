@@ -90,7 +90,7 @@ Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugan
 
 ## Magento® 2 Konfiguration
 
-Es wird empfohlen, das Standardland des Shops auf Deutschland einzustellen, damit die Vervollständigung von Adressen im Shop-Frontend funktioniert, ohne dass der Kunde zunächst das Land wählen muss (siehe auch [Unterstützte Länder](#unterstütze-länder)).
+Es wird empfohlen, das Standardland des Shops auf Deutschland einzustellen, damit die Vervollständigung von Adressen im Shop-Frontend funktioniert, ohne dass der Kunde zunächst das Land wählen muss (siehe auch [Unterstützte Länder](#unterst%C3%BCtzte-l%C3%A4nder)).
 
 Wenn ein anderes Land eingestellt ist, erfolgt keine Vervollständigung der Adresse.
 
@@ -108,7 +108,7 @@ Folgende Eingabefelder werden vom Datafactory Autocomplete Modul vervollständig
 
 Sobald in eines der o.g. Felder Daten eingegeben werden, die zur Vervollständigung der Adresse ausreichen, erscheinen Vorschläge, aus denen der Kunde wählen kann. Die übrigen Felder werden dann (soweit möglich) automatisch befüllt.
 
-Das Land muss auf Deutschland eingestellt sein, bevor in die o.g. Felder Daten eingegeben werden, sonst erfolgt keine Vervollständigung. Beachten Sie die Hinweise im Abschnitt [Unterstützte Länder](#unterstütze-länder).
+Das Land muss auf Deutschland eingestellt sein, bevor in die o.g. Felder Daten eingegeben werden, sonst erfolgt keine Vervollständigung. Beachten Sie die Hinweise im Abschnitt [Unterstützte Länder](#unterst%C3%BCtzte-l%C3%A4nder).
 
 ## Adresseingabe im Kundenkonto
 
@@ -146,7 +146,7 @@ Folgende Eingabefelder werden vom Datafactory Autocomplete Modul vervollständig
 
 Sobald in eines der o.g. Felder Daten eingegeben werden, die zur Vervollständigung der Adresse ausreichen, erscheinen Vorschläge, aus denen der Kunde wählen kann. Die übrigen Felder werden dann (soweit möglich) automatisch befüllt.
 
-Das Land muss auf Deutschland eingestellt sein, bevor in die o.g. Felder Daten eingegeben werden, sonst erfolgt keine Vervollständigung. Beachten Sie die Hinweise im Abschnitt [Unterstützte Länder](#unterstütze-länder).
+Das Land muss auf Deutschland eingestellt sein, bevor in die o.g. Felder Daten eingegeben werden, sonst erfolgt keine Vervollständigung. Beachten Sie die Hinweise im Abschnitt [Unterstützte Länder](#unterst%C3%BCtzte-l%C3%A4nder).
 
 ## Adresseingabe im Kundenkonto
 
