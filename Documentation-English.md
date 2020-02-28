@@ -100,6 +100,8 @@ If another country is chosen, the address will not be auto-completed.
 
 In the checkout, billing and shipping addresses can be completed automatically.
 
+![Screenshot_2020-02-28_at_09.40.07](uploads/c0fb9a614ce9d572548d365955324e20/Screenshot_2020-02-28_at_09.40.07.png)
+
 These input fields are auto-completed by the Datafactory Autocomplete module:
 
 - Street 1
