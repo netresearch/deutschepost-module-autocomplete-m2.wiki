@@ -138,6 +138,8 @@ Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Mod
 
 Im Checkout steht die Vervollständigung für Rechnungs- und Lieferadressen zur Verfügung.
 
+![Screenshot_2020-02-28_at_09.40.07](uploads/c0fb9a614ce9d572548d365955324e20/Screenshot_2020-02-28_at_09.40.07.png)
+
 Folgende Eingabefelder werden vom Datafactory Autocomplete Modul vervollständigt:
 
 - Straße 1
