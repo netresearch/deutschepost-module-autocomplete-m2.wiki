@@ -79,7 +79,7 @@ Bei der Installation werden keine Datenbank-Tabellen verändert oder Felder hinz
 
 Die Konfigurations-Einstellungen finden Sie im Magento® 2 Adminpanel unter:
 
-> Stores → Konfiguration → Kunden → Kunden Konfiguration → Deutsche Post Direkt Autocomplete
+> Stores → Konfiguration → Kunden → Deutsche Post Direkt Autocomplete
 
 Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werden:
 
