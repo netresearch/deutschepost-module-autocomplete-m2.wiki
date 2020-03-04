@@ -16,21 +16,21 @@ The following requirements must be met for a smooth operation of the extension.
 
 The following Magento® 2 versions are supported:
 
-- Open Source 2.2.3 or newer
-- Commerce 2.2.3 or newer
+* Open Source 2.2.3 or newer
+* Commerce 2.2.3 or newer
 
 ### PHP
 
 These PHP versions are supported by the extension:s
 
-- PHP 7.1+
-- PHP 7.2+
-- PHP 7.3+
+* PHP 7.1+
+* PHP 7.2+
+* PHP 7.3+
 
 Further information can also be found in these files inside the extension package / repository:
 
-- `README.md`
-- `composer.json`
+* `README.md`
+* `composer.json`
 
 If in doubt: the version information in the file *composer.json* supersedes any other information.
 
@@ -40,12 +40,12 @@ The extension supports common browsers in their latest versions. It might also w
 
 The functionality in the shop frontend has been tested in the following desktop browsers:
 
-- Chrome 69
-- Firefox 62
-- Edge 42
-- IE 11
-- Safari 11
-- Opera 56
+* Chrome 69
+* Firefox 62
+* Edge 42
+* IE 11
+* Safari 11
+* Opera 56
 
 ## Hints for using the module
 
@@ -83,10 +83,10 @@ The configuration in the Magento® 2 admin panel can be found here:
 
 In this configuration section, the following settings can be made:
 
-- *Api User*: Enter the username which you received from Deutsche Post Direkt, see [Login data](#login-data).
-- *Api Password*: Enter the password for the above user.
-- *Enable Address autocompletion*: Select if the module should be activated.
-- *Logging*: If enabled, the communication with *Datafactory Autocomplete* will be logged in `var/log/postdirekt_autocomplete.log`.
+* *Api User*: Enter the username which you received from Deutsche Post Direkt, see [Login data](#login-data).
+* *Api Password*: Enter the password for the above user.
+* *Enable Address autocompletion*: Select if the module should be activated.
+* *Logging*: If enabled, the communication with *Datafactory Autocomplete* will be logged in `var/log/postdirekt_autocomplete.log`.
 
 The module does not have a sandbox mode. You need [Login data](#login-data) in any case.
 
@@ -106,11 +106,11 @@ In the checkout, billing and shipping addresses can be completed automatically.
 
 These input fields are auto-completed by the Datafactory Autocomplete module:
 
-- Street 1
-- Postal code (ZIP)
-- City
+* Street 1
+* Postal code (ZIP)
+* City
 
-As soon as sufficient data has been entered into one of the above fields, suggestions will be displayed from which the customer can chosse. The other fields will then be filled in automatically (as far
+As soon as sufficient data has been entered into one of the above fields, suggestions will be displayed from which the customer can chose. The other fields will then be filled in automatically (as far
 as possible).
 
 The country has be set to Germany before entering data into the above fields. Otherwise, no auto-completion will happen. See also the notes about [Supported countries](#supported-countries).
@@ -129,13 +129,13 @@ Address completion is not available in the admin panel.
 
 If no address suggestions appear, check the following things:
 
-- Is the module enabled?
-- Is the address country set to Germany?
-- Are there problems with the login data? This can be checked in the browser console and in the log.
+* Is the module enabled?
+* Is the address country set to Germany?
+* Are there problems with the login data? This can be checked in the browser console and in the log.
 
 ### Uninstalling the module
 
-To uninstall the module, follow the steps described in the file *readme.md* from
+To uninstall the module, follow the steps described in the file *README.md* from
 the module package.
 
 ## Technical support
