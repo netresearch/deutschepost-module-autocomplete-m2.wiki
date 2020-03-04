@@ -16,21 +16,21 @@ Die nachfolgenden Voraussetzungen müssen für den reibungslosen Betrieb des Mod
 
 Folgende Magento® 2-Versionen werden vom Modul unterstützt:
 
-- Open Source 2.3.0 und neuer
-- Commerce 2.3.0 und neuer
+* Open Source 2.3.0 und neuer
+* Commerce 2.3.0 und neuer
 
 ### PHP
 
 Folgende PHP-Versionen werden vom Modul unterstützt:
 
-- PHP 7.1+
-- PHP 7.2+
-- PHP 7.3+
+* PHP 7.1+
+* PHP 7.2+
+* PHP 7.3+
 
 Weitere Informationen finden Sie auch in diesen Dateien im Modulpackage:
 
-- `README.md`
-- `composer.json`
+* `README.md`
+* `composer.json`
 
 Im Zweifelsfall sind die Versionsangaben in der Datei *composer.json* maßgeblich.
 
@@ -40,12 +40,12 @@ Grundsätzlich werden die aktuellen Versionen gängiger Browser unterstützt. Da
 
 Die Funktion im Shop-Frontend wurde in folgenden Desktop-Browsern getestet:
 
-- Chrome 69
-- Firefox 62
-- Edge 42
-- IE 11
-- Safari 11
-- Opera 56
+* Chrome 69
+* Firefox 62
+* Edge 42
+* IE 11
+* Safari 11
+* Opera 56
 
 ## Hinweise zur Verwendung des Moduls
 
@@ -83,10 +83,10 @@ Die Konfigurations-Einstellungen finden Sie im Magento® 2 Adminpanel unter:
 
 Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werden:
 
-- *Aktiviert (Enabled)*: Wählen Sie, ob das Modul aktiv sein soll.
-- *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
-- *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
-- *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit der *Datafactory Autocomplete* in `var/log/postdirekt_autocomplete.log` protokolliert.
+* *Aktiviert (Enabled)*: Wählen Sie, ob das Modul aktiv sein soll.
+* *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
+* *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
+* *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit der *Datafactory Autocomplete* in `var/log/postdirekt_autocomplete.log` protokolliert.
 
 Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugangsdaten](#zugangsdaten) erforderlich.
 
@@ -104,9 +104,9 @@ Im Checkout steht die Vervollständigung für Rechnungs- und Lieferadressen zur 
 
 Folgende Eingabefelder werden vom Datafactory Autocomplete Modul vervollständigt:
 
-- Straße 1
-- Postleitzahl
-- Ort
+* Straße 1
+* Postleitzahl
+* Ort
 
 Sobald in eines der o.g. Felder Daten eingegeben werden, die zur Vervollständigung der Adresse ausreichen, erscheinen Vorschläge, aus denen der Kunde wählen kann. Die übrigen Felder werden dann (soweit möglich) automatisch befüllt.
 
@@ -126,9 +126,9 @@ Im Adminpanel steht die Adress-Vervollständigung nicht zur Verfügung.
 
 Wenn bei der Eingabe von Adressen keine Vorschläge erscheinen, prüfen Sie folgende Punkte:
 
-- Ist das Modul aktiviert?
-- Ist das Land auf Deutschland eingestellt?
-- Gibt es Probleme mit den Zugangsdaten? Diese sind an 401-Fehlern in der Browserkonsole (Dev Tools) sowie im Log erkennbar.
+* Ist das Modul aktiviert?
+* Ist das Land auf Deutschland eingestellt?
+* Gibt es Probleme mit den Zugangsdaten? Diese sind an 401-Fehlern in der Browserkonsole (Dev Tools) sowie im Log erkennbar.
 
 ## Modul deinstallieren
 
@@ -144,9 +144,9 @@ Im Checkout steht die Vervollständigung für Rechnungs- und Lieferadressen zur 
 
 Folgende Eingabefelder werden vom Datafactory Autocomplete Modul vervollständigt:
 
-- Straße 1
-- Postleitzahl
-- Ort
+* Straße 1
+* Postleitzahl
+* Ort
 
 Sobald in eines der o.g. Felder Daten eingegeben werden, die zur Vervollständigung der Adresse ausreichen, erscheinen Vorschläge, aus denen der Kunde wählen kann. Die übrigen Felder werden dann (soweit möglich) automatisch befüllt.
 
