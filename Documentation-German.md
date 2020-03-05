@@ -12,7 +12,7 @@ Diese Dokumentation erklärt die **Installation, Konfiguration und Nutzung** des
 
 Die nachfolgenden Voraussetzungen müssen für den reibungslosen Betrieb des Moduls erfüllt sein.
 
-### Magento 2
+### Magento® 2
 
 Folgende Magento® 2-Versionen werden vom Modul unterstützt:
 
