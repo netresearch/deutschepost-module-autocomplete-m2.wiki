@@ -87,12 +87,12 @@ Stores → Configuration → Customers → Deutsche Post Direkt
 
 In this configuration section, the following settings can be made:
 
-* *Api User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Data](#login-data).
+* *Api User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Credentials](#login-credentials).
 * *Api Password*: Enter the password for the above user.
 * *Enable Address Autocompletion*: Select if the module should be active.
 * *Logging*: If enabled, the communication with *Datafactory Autocomplete* will be logged to `var/log/postdirekt_autocomplete.log`.
 
-The module does not have a sandbox mode. You need valid [login data](#login-data) to use this module.
+The module does not have a sandbox mode. You need valid [login credentials](#login-credentials) to use this module.
 
 ## Module Usage
 
