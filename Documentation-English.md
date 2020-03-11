@@ -53,7 +53,7 @@ The functionality in the shop frontend has been tested in the following desktop 
 
 The module communicates with the service *Datafactory Autocomplete* by Deutsche Post Direkt. To use this service, login credentials are required. You must obtain valid credentials from Deutsche Post Direkt.
 
-Further information at https://www.deutschepost.de/en/d/deutsche-post-direkt/addressfactory.html
+A new account can be registered via https://www.deutschepost.de/en/d/deutsche-post-direkt/addressfactory.html
 
 ### Supported Countries
 
@@ -61,11 +61,11 @@ Address autocompletion is only available for addresses in Germany.
 
 We recommend setting the shop's default country to Germany so the address autocompletion is active by default.
 
-If another country is chosen, the no autocomplete suggestions will be shown.
+If another country is chosen, then no autocomplete suggestions will be shown.
 
 ### Data Protection / GDPR
 
-To facilitate address autocompletion, the customer's personal data street, ZIP code, and city are transmitted to Deutsche Post Direkt. According to the GDPR, the merchant needs the agreement from the customer to pass this data on to Deutsch Post Direkt, e.g. via the shop's terms and conditions.
+To facilitate address autocompletion, the customer's personal data (street, ZIP code, and city) are transmitted to Deutsche Post Direkt. According to the GDPR, the merchant needs the agreement from the customer to pass this data on to Deutsch Post Direkt, e.g. via the shop's terms and conditions.
 
 No additional information or metadata are stored in Magento® 2.
 
@@ -87,8 +87,8 @@ Stores → Configuration → Customers → Deutsche Post Direkt
 
 In this configuration section, the following settings can be made:
 
-* *Api User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Credentials](#login-credentials).
-* *Api Password*: Enter the password for the above user.
+* *API User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Credentials](#login-credentials).
+* *API Password*: Enter the password for the above user.
 * *Enable Address Autocompletion*: Select if the module should be active.
 * *Logging*: If enabled, the communication with *Datafactory Autocomplete* will be logged to `var/log/postdirekt_autocomplete.log`.
 
@@ -108,7 +108,7 @@ The following input fields are processed by the Datafactory Autocomplete module:
 * Postal code (ZIP)
 * City
 
-As soon as sufficient data has been entered into one of the above fields, suggestions will be displayed from which the customer can chose. The other fields will then be filled in automatically (as far as possible).
+As soon as sufficient data has been entered into one of the above fields, suggestions will be displayed from which the customer can choose. The other fields will then be filled in automatically (as far as possible).
 
 The country has be set to Germany before entering data into the above fields. Otherwise, no autocompletion will happen. See also the notes about [supported countries](#supported-countries).
 
