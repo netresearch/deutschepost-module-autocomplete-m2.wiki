@@ -43,7 +43,6 @@ The functionality in the shop frontend has been tested in the following desktop 
 * Chrome 69
 * Firefox 62
 * Edge 42
-* IE 11
 * Safari 11
 * Opera 56
 

@@ -43,7 +43,6 @@ Die Funktion im Shop-Frontend wurde in folgenden Desktop-Browsern getestet:
 * Chrome 69
 * Firefox 62
 * Edge 42
-* IE 11
 * Safari 11
 * Opera 56
 
