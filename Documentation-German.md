@@ -23,9 +23,7 @@ Folgende Magento® 2-Versionen werden vom Modul unterstützt:
 
 Folgende PHP-Versionen werden vom Modul unterstützt:
 
-* PHP 7.1+
-* PHP 7.2+
-* PHP 7.3+
+* PHP 7.1 und neuer
 
 Weitere Informationen finden Sie auch in diesen Dateien im Modulpackage:
 
@@ -89,7 +87,6 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 * *Aktiviert (Enabled)*: Wählen Sie, ob das Modul aktiv sein soll.
 * *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
 * *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
-* *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit der *Datafactory Autocomplete* in `var/log/postdirekt_autocomplete.log` protokolliert.
 
 Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugangsdaten](#zugangsdaten) erforderlich.
 
