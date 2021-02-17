@@ -23,9 +23,7 @@ The following Magento® 2 versions are supported:
 
 These PHP versions are supported:
 
-* PHP 7.1+
-* PHP 7.2+
-* PHP 7.3+
+* PHP 7.1 or newer
 
 Further information can also be found in these files inside the extension package / repository:
 
@@ -89,7 +87,6 @@ In this configuration section, the following settings can be made:
 * *API User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Credentials](#login-credentials).
 * *API Password*: Enter the password for the above user.
 * *Enable Address Autocompletion*: Select if the module should be active.
-* *Logging*: If enabled, the communication with *Datafactory Autocomplete* will be logged to `var/log/postdirekt_autocomplete.log`.
 
 The module does not have a sandbox mode. You need valid [login credentials](#login-credentials) to use this module.
 
