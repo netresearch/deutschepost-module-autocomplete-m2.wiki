@@ -87,6 +87,8 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 * *Aktiviert (Enabled)*: Wählen Sie, ob das Modul aktiv sein soll.
 * *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
 * *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
+* *Hausnummern Hinweis anzeigen (Enabled)*: Wählen Sie, ob die Straßennummern-Infobox aktiviert werden soll.
+* *Hausnummern Hinweistext (House number hint text)*: Geben Sie den Text ein, der als Infobox am Adress-Straßenfeld bei Adressvorschlagsauswahl angezeigt werden soll. 
 
 Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugangsdaten](#zugangsdaten) erforderlich.
 
