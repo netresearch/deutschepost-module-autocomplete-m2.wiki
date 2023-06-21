@@ -62,7 +62,7 @@ Wenn ein anderes Land eingestellt ist, erfolgt keine Vervollständigung der Adre
 
 ### Datenschutz / DSGVO
 
-Zur Vervollständigung der Kundenadresse werden persönliche Daten des Kunden (Straße, Postleitzahl, Ort) an Deutsche Post Direkt übertragen. Dies ist für die Funktion des Moduls erforderlich. Gemäß DSGVO (Datenschutz-Grundverordnung der EU) müssen Sie sich hierfür das Einverständnis Ihrer Kunden einholen, z.B. über die AGB des Shops.
+Zur Vervollständigung der Kundenadresse werden persönliche Daten des Kunden (Straße, Postleitzahl, Ort) an Deutsche Post Direkt übertragen. Dies ist für die Funktion des Moduls erforderlich.
 
 Es werden keine zusätzlichen Daten oder Meta-Angaben in Magento® 2 gespeichert, sondern lediglich die im Shop-Frontend eingegebene Kundenadresse.
 
