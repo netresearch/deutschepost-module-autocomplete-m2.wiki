@@ -62,7 +62,7 @@ If another country is chosen, then no autocomplete suggestions will be shown.
 
 ### Data Protection / GDPR
 
-To facilitate address autocompletion, the customer's personal data (street, ZIP code, and city) are transmitted to Deutsche Post Direkt. According to the GDPR, the merchant needs the agreement from the customer to pass this data on to Deutsch Post Direkt, e.g. via the shop's terms and conditions.
+To facilitate address autocompletion, the customer's personal data (street, ZIP code, and city) are transmitted to Deutsche Post Direkt.
 
 No additional information or metadata are stored in Magento® 2.
 
